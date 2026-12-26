@@ -449,3 +449,28 @@ body.cover-page { padding-top: 0; }
 @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* --- MARKETPLACE LAYER (Dec 26 expansion) --- */
+.package-section{max-width:1100px;margin:0 auto;padding:10px 20px 30px}
+.package-box{border:1px solid var(--accent);background:linear-gradient(180deg,rgba(212,175,55,.07),rgba(212,175,55,.02));padding:28px 30px}
+.package-lede{font-size:1.05rem;line-height:1.7}
+.package-list{list-style:none;margin:18px 0;padding:0}
+.package-list li{padding:10px 0 10px 26px;position:relative;border-bottom:1px solid var(--border-color);line-height:1.6;color:var(--text-primary)}
+.package-list li:before{content:"◆";color:var(--accent);position:absolute;left:0}
+.package-list li strong{color:var(--accent);letter-spacing:.5px}
+.price-slot{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1px dashed rgba(212,175,55,.6);padding:16px 20px;margin:20px 0;background:rgba(0,0,0,.45);flex-wrap:wrap}
+.price-slot-label{letter-spacing:3px;text-transform:uppercase;font-size:.72rem;color:var(--text-secondary)}
+.price-slot-value{font-family:var(--font-script);color:var(--accent);letter-spacing:1px}
+.buy-row{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.buy-btn{background:transparent;border:1px solid var(--accent);color:var(--accent);padding:14px 34px;font-weight:700;letter-spacing:2px;text-transform:uppercase;opacity:.55;cursor:not-allowed}
+.buy-note{color:var(--text-secondary);font-size:.85rem;line-height:1.6;flex:1;min-width:240px}
+.buy-note a{color:var(--accent)}
+.market-band{border-top:1px solid var(--border-color);border-bottom:1px solid var(--border-color);background:radial-gradient(circle at top,#151310,#0a0a0a);padding:56px 5%;text-align:center}
+.market-band h2{letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
+.market-band p{max-width:760px;margin:0 auto 22px;color:var(--text-secondary);line-height:1.7}
+.rights-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;max-width:1100px;margin:26px auto}
+.rights-card{border:1px solid var(--border-color);background:#101010;padding:24px;text-align:left}
+.rights-card h3{color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;font-size:.9rem;margin-bottom:10px}
+.rights-card p{color:var(--text-secondary);line-height:1.65;font-size:.92rem}
+.account-wrap{max-width:640px;margin:0 auto;padding:0 20px 40px}
+.account-note{border:1px solid rgba(212,175,55,.5);background:rgba(212,175,55,.05);padding:16px 20px;line-height:1.65;color:var(--text-secondary);margin-bottom:24px}
