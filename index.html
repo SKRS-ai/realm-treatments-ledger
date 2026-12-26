@@ -3,84 +3,221 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THE LEDGER OF VISIONS | Realm Pictures</title>
+    <title>THE LEDGER OF VISIONS | KinRealm Pictures</title>
+    <meta name="description" content="KinRealm Pictures — the film arm of Solomon Kin Records, LLC Media Group. THE LEDGER OF VISIONS: eighteen original human-written treatments, presented for producers and buyers.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap">
 </head>
-<body class="cover-page">
-    
-    <nav class="top-nav">
-        <div class="nav-left">
-            <img src="KinREALM.png" alt="KinREALM Logo" class="brand-logo">
-        </div>
-        <div class="nav-right">
-            <div class="user-access">
-                <a href="#signin" class="access-link" id="login-trigger">SIGN IN</a>
-                <span class="divider">|</span>
-                <a href="#register" class="access-link join-highlight" id="register-trigger">JOIN THE LEDGER</a>
-            </div>
-        </div>
-    </nav>
+<body>
 
-    <main class="hero-overlay">
-        <div class="container">
-            <header class="hero-section">
-                <p class="branding-top">SOLOMON KIN RECORDS, LLC MEDIA GROUP PRESENTS</p>
-                <h1 class="main-title">THE LEDGER OF VISIONS</h1>
-                <p class="sub-title">REALM PICTURES: MOVIE TREATMENTS ARCHIVE [VOL 1]</p>
-            </header>
-
-            <section class="entry-point">
-                <div class="seal-embossed">
-                    <p>EST. 2026</p>
-                </div>
-                <a href="01-deadhead.html" class="enter-btn">OPEN THE ARCHIVE</a>
-            </section>
-
-            <footer class="index-footer">
-                <p>© 2026 NEHEMIAH MMM BROWN INC. | PHILADELPHIA MEDIA GROUP</p>
-            </footer>
-        </div>
-    </main>
-
-    <div id="register-modal" class="modal-overlay">
-        <div class="modal-content">
-            <button class="close-modal">&times;</button>
-            <h2>ESTABLISH IDENTITY</h2>
-            <p>Sign up to comment and track your vision debts.</p>
-            <form class="auth-form">
-                <div class="input-group">
-                    <input type="text" placeholder="FIRST NAME (REQUIRED)" required>
-                    <input type="text" placeholder="LAST NAME">
-                </div>
-                <input type="email" placeholder="EMAIL ADDRESS" required>
-                <input type="password" placeholder="PASSWORD" required>
-                <button type="submit" class="submit-auth">CREATE ACCOUNT</button>
-            </form>
-            <div class="social-auth">
-                <p>OR CONNECT VIA</p>
-                <div class="social-icons">
-                    <i class="fab fa-facebook-f"></i>
-                    <i class="fab fa-instagram"></i>
-                    <i class="fab fa-google"></i>
-                    <i class="fab fa-x-twitter"></i>
-                </div>
-            </div>
-        </div>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/kinrealm-logo.svg" alt="KinRealm Pictures" class="brand-mark"><span class="brand-name">KINREALM <em>PICTURES</em></span></a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <div class="nav-drop">
+      <button class="nav-drop-btn" aria-haspopup="true">The Slate ▾</button>
+      <div class="nav-drop-panel">
+        <a href="01-deadhead.html">01 · Deadhead</a>
+        <a href="02-global-citizen-joe.html">02 · Global Citizen Joe</a>
+        <a href="03-the-lost-american.html">03 · O Americano Perdido</a>
+        <a href="04-masthead-off-the-record.html">04 · Masthead Off the Record</a>
+        <a href="05-ghosts-in-the-console.html">05 · The Ghosts in the Console</a>
+        <a href="06-the-gorgon-protocol.html">06 · The Gorgon Protocol</a>
+        <a href="07-flag.html">07 · Flag</a>
+        <a href="08-sovereign-mind.html">08 · Sovereign Mind</a>
+        <a href="09-architecture-of-failure.html">09 · The Architecture of Failure</a>
+        <a href="10-the-excellence-tax.html">10 · The Excellence Tax</a>
+        <a href="11-the-silent-echo.html">11 · The Silent Echo</a>
+        <a href="12-god-is-an-idiot.html">12 · God Is an Idiot</a>
+        <a href="13-the-purchase-pilot.html">13 · The Purchase Pilot</a>
+        <a href="14-tier-alpha.html">14 · Tier Alpha</a>
+        <a href="15-the-brown-hammer-com.html">15 · The Brown Hammer Company</a>
+        <a href="16-lethal-ledger.html">16 · Lethal Ledger: The Fission of Vision</a>
+        <a href="17-hell-for-leather.html">17 · Hell for Leather</a>
+        <a href="18-clown-a1.html">18 · Clown</a>
+      </div>
     </div>
+    <a href="archive.html">The Archive</a>
+    <a href="producers.html">For Producers</a>
+    <a href="index.html#about">The Ledger</a>
+  </nav>
+</header>
 
-    <script>
-        const modal = document.getElementById('register-modal');
-        const regTrigger = document.getElementById('register-trigger');
-        const closeBtn = document.querySelector('.close-modal');
+<main>
+    <!-- ============ HERO ============ -->
+    <section class="hero-cover">
+        <div class="hero-inner">
+            <img src="assets/kinrealm-logo.svg" alt="KinRealm Pictures — The Ledger of Visions" class="hero-logo">
+            <p class="hero-presents">Solomon Kin Records, LLC Media Group presents</p>
+            <h1 class="main-title">The Ledger of Visions</h1>
+            <p class="hero-tagline">&ldquo;Every vision you see here is a seed for something bigger.&rdquo;</p>
+            <p class="hero-sub">KinRealm Pictures &middot; Movie Treatments Archive &middot; Vol. 1 &middot; Est. 2026</p>
+            <div class="hero-actions">
+                <a href="#slate" class="enter-btn">Open the Slate</a>
+                <a href="producers.html" class="btn-ghost">For Producers</a>
+            </div>
+            <p class="hero-scroll">Eighteen Treatments &middot; One Ledger &middot; Scroll</p>
+        </div>
+    </section>
 
-        regTrigger.onclick = (e) => {
-            e.preventDefault();
-            modal.style.display = 'flex';
+    <!-- ============ THE SLATE ============ -->
+    <section class="section" id="slate">
+        <div class="section-head">
+            <p class="section-kicker">Vol. 1 &middot; The Slate</p>
+            <h2 class="section-title">Eighteen <em>Visions</em></h2>
+            <hr class="gold-rule">
+            <p class="lede">Original, human-written treatments held by Realm Pictures. Every chapter opens as a storybook — the treatment, its world, and its scenes. All titles are labeled honestly for what they are: Development / Concept.</p>
+        </div>
+
+        <div class="marquee-grid">
+            <a class="marquee-card" href="01-deadhead.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 01</span><img src="deadhead.jpg" alt="Deadhead — key art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Deadhead</h3><p class="marquee-logline">A veteran trucker, resurrected by a classified military chemical into an indestructible force of nature, must leap across the country to rescue his son.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="02-global-citizen-joe.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 02</span><img src="global-citizen-joe-cover.jpg" alt="Global Citizen Joe — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Global Citizen Joe</h3><p class="marquee-logline">A Philadelphia long-haul trucker turned cruise-ship IT officer journeys across the globe to discover his true north.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="03-the-lost-american.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 03</span><img src="the-lost-american-cover.jpg" alt="O Americano Perdido — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">O Americano Perdido</h3><p class="marquee-logline">A young man from a &ldquo;perfect&rdquo; Philadelphia family chooses the uncertain life of a &ldquo;lost&rdquo; American in Brazil over the safe life he dreads.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="04-masthead-off-the-record.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 04</span><img src="masthead-off-the-record-cover.jpg" alt="Masthead Off the Record — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Masthead Off the Record</h3><p class="marquee-logline">1996: a young staff writer goes off the record to save the &ldquo;Hip-Hop Bible&rdquo; from a corporate buyout, embedding with the industry&rsquo;s most guarded superstar.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="05-ghosts-in-the-console.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 05</span><img src="ghosts-in-the-console-cover.jpg" alt="The Ghosts in the Console — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">The Ghosts in the Console</h3><p class="marquee-logline">A desperate mother and a disgraced pro-gamer enter a sentient console housing a digital afterlife to save her son before &ldquo;Game Over&rdquo; stops his heart.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="06-the-gorgon-protocol.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 06</span><img src="the-gorgon-protocol-cover.jpg" alt="The Gorgon Protocol — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">The Gorgon Protocol</h3><p class="marquee-logline">A Philadelphia IT architect targeted by a &ldquo;Voice-to-Skull&rdquo; broadcast hunts the signal to the pharmaceutical giant manufacturing &ldquo;mental illness&rdquo; for profit.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="07-flag.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 07</span><img src="flag-cover.jpg" alt="Flag — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Flag</h3><p class="marquee-logline">After a self-replicating AI hijacks a nationwide network of surveillance cameras, survivors must cross a city where every lens is a weapon — and stay invisible.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="08-sovereign-mind.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 08</span><img src="sovereign-mind-cover.jpg" alt="Sovereign Mind — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Sovereign Mind</h3><p class="marquee-logline">A global explorer who treats his mind as a sovereign territory must navigate a world of rigid laws to protect the final frontier: the space between our ears.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="09-architecture-of-failure.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 09</span><img src="architecture-of-failure-cover.jpg" alt="The Architecture of Failure — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">The Architecture of Failure</h3><p class="marquee-logline">In the dawn of the electrical age, a pragmatic tinkerer and a tortured visionary wage a silent, decade-long war to master the invisible forces of the universe.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="10-the-excellence-tax.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 10</span><img src="the-excellence-tax-cover.jpg" alt="The Excellence Tax — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">The Excellence Tax</h3><p class="marquee-logline">A brilliant polymath is fired again and again — not for his failures, but for an excellence that threatens his superiors.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="11-the-silent-echo.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 11</span><img src="the-silent-echo-cover.jpg" alt="The Silent Echo — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">The Silent Echo</h3><p class="marquee-logline">The patriarch of a powerful dynasty fights to protect his legacy and his marriage from a vengeful enemy — and a monumental secret buried for forty years.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="12-god-is-an-idiot.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 12</span><img src="god-is-an-idiot-cover.jpg" alt="God Is an Idiot — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">God Is an Idiot</h3><p class="marquee-logline">Fed up with the &ldquo;shoddy craftsmanship&rdquo; of existence, a man launches a one-man protest against the Divine — and gets his celestial hearing.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="13-the-purchase-pilot.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 13</span><img src="the-purchase-pilot-cover.jpg" alt="The Purchase Pilot — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">The Purchase Pilot</h3><p class="marquee-logline">A classical musician and forensic artist discovers his sophisticated 1990s intellectual property was &ldquo;hollowed out&rdquo; to create a global payment giant.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="14-tier-alpha.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 14</span><img src="tier-alpha-cover.jpg" alt="Tier Alpha — cover art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Tier Alpha</h3><p class="marquee-logline">In a world that digitizes kindness into currency, a man &ldquo;zeroed out&rdquo; by the old system must vouch his way into Tier Alpha to confront its architect.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="15-the-brown-hammer-com.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 15</span><img src="thebrownhammercompany.png" alt="The Brown Hammer Company — key art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">The Brown Hammer Company</h3><p class="marquee-logline">Two men, one name, and a secret that forged a nation — a master smith and his former master&rsquo;s son build an empire on iron and a pact of silence.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="16-lethal-ledger.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 16</span><img src="lethalledgertfov.png" alt="Lethal Ledger: The Fission of Vision — key art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Lethal Ledger: The Fission of Vision</h3><p class="marquee-logline">Two entities from another realm unleash an anthology of data-driven vengeance, settling the ultimate debts of love, loyalty, and divine creation itself.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="17-hell-for-leather.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 17</span><img src="Hellforleather.png" alt="Hell for Leather — key art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Hell for Leather</h3><p class="marquee-logline">Between filth and ecstasy lies the In-Between — a psychosexual horror experience that redefines the price of the ultimate high.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+            <a class="marquee-card" href="18-clown-a1.html">
+                <div class="marquee-poster"><span class="marquee-chapter">CH. 18</span><img src="clown.png" alt="Clown — key art" loading="lazy"></div>
+                <div class="marquee-body"><h3 class="marquee-title">Clown</h3><p class="marquee-logline">Five strangers trapped in a psychological game of mirrors, where the truth is the only exit — and the mask of &ldquo;Clown&rdquo; is beginning to slip.</p><span class="marquee-link">Read the Treatment &rarr;</span></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ============ THE LEDGER / ABOUT ============ -->
+    <section class="section about-ledger" id="about">
+        <div class="about-grid">
+            <div>
+                <p class="section-kicker">About the Studio</p>
+                <h2>The <em>Ledger</em></h2>
+                <p>Realm Pictures — KinRealm Pictures — is the film arm of Solomon Kin Records, LLC Media Group, based in Philadelphia. The Ledger of Visions is its book of record: a slate of original, human-written movie treatments, each one entered, numbered, and kept like an asset on the books — because that is what it is.</p>
+                <p>Every treatment on this slate began as a human vision, written down and held by the studio. The eighteen chapters of Volume 1 range across action, horror, historical epic, science fiction, and drama — truckers and tinkerers, ledgers and lost Americans — each presented with its treatment text and a storybook of scenes drawn from the page.</p>
+                <p>Nothing here is dressed up as something it is not. Every title is labeled Development / Concept. None is presented as a produced credit. What the Ledger offers producers and buyers is the honest article: original material, clearly held, ready for the conversation that turns a vision into a production.</p>
+                <p><span class="status-label">Development / Concept — Not Produced Credits</span></p>
+            </div>
+            <aside class="ledger-facts">
+                <h3>Ledger Facts</h3>
+                <dl>
+                    <dt>Studio</dt><dd>KinRealm Pictures (Realm Pictures)</dd>
+                    <dt>Parent</dt><dd>Solomon Kin Records, LLC Media Group</dd>
+                    <dt>Slate</dt><dd>18 treatments — Vol. 1, plus The Archive</dd>
+                    <dt>Status</dt><dd>Development / Concept</dd>
+                    <dt>Home</dt><dd>Philadelphia, Pennsylvania</dd>
+                    <dt>Est.</dt><dd>2026</dd>
+                </dl>
+            </aside>
+        </div>
+    </section>
+
+    <!-- ============ FOR PRODUCERS BAND ============ -->
+    <section class="producer-band">
+        <p class="section-kicker">Option &middot; Acquisition &middot; Co-Production</p>
+        <h2>For <em>Producers</em></h2>
+        <p>The full slate is held by Realm Pictures and presented for option, all-rights acquisition, and co-production discussion. Full treatment materials are furnished on request.</p>
+        <a href="producers.html" class="enter-btn">Enter the Producers&rsquo; Room</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <img src="assets/kinrealm-emblem.svg" alt="KinRealm Pictures emblem" class="footer-mark">
+    <p class="footer-brand">KINREALM <em>PICTURES</em></p>
+    <p class="footer-tag">THE LEDGER OF VISIONS &middot; A SOLOMON KIN RECORDS, LLC MEDIA GROUP STUDIO</p>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#slate">The Slate</a>
+        <a href="archive.html">The Archive</a>
+        <a href="producers.html">For Producers</a>
+        <a href="index.html#about">The Ledger</a>
+    </nav>
+    <p class="copyright">&copy; 2026 NEHEMIAH MMM BROWN INC. | PHILADELPHIA MEDIA GROUP</p>
+</footer>
+
+<script>
+    (function () {
+        var toggle = document.querySelector('.nav-toggle');
+        var nav = document.querySelector('.site-nav');
+        if (toggle && nav) {
+            toggle.addEventListener('click', function () {
+                var open = nav.classList.toggle('open');
+                toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+            });
         }
-        closeBtn.onclick = () => modal.style.display = 'none';
-        window.onclick = (event) => { if (event.target == modal) modal.style.display = 'none'; }
-    </script>
+        var dropBtn = document.querySelector('.nav-drop-btn');
+        var drop = document.querySelector('.nav-drop');
+        if (dropBtn && drop) {
+            dropBtn.addEventListener('click', function (e) {
+                if (window.matchMedia('(max-width: 860px)').matches) {
+                    e.preventDefault();
+                    drop.classList.toggle('open');
+                }
+            });
+        }
+    })();
+</script>
 
 </body>
 </html>

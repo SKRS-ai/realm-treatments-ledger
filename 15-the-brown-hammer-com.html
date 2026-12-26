@@ -1,69 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THE BROWN HAMMER COMPANY | Ledger of Visions</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Brown Hammer Company | KINREALM PICTURES — THE LEDGER OF VISIONS</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.chapter-hero{position:relative;text-align:center;padding:140px 5% 56px;overflow:hidden;background:#0a0a0a}
+.chapter-hero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.chapter-hero .hero-shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,10,10,.55),rgba(10,10,10,.92))}
+.chapter-hero .hero-inner{position:relative;max-width:860px;margin:0 auto}
+.chapter-hero .kicker{color:#d4af37;letter-spacing:4px;text-transform:uppercase;font-size:.75rem}
+.chapter-hero h1{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;font-size:2.4rem;margin:14px 0 12px;color:#f5f5f5}
+.chapter-hero .logline{font-family:'Courier Prime',Courier,monospace;color:#f5f5f5;font-size:1.05rem;line-height:1.7}
+.chapter-hero .status-label{display:inline-block;margin-top:18px;border:1px solid #d4af37;color:#d4af37;padding:6px 16px;letter-spacing:2px;text-transform:uppercase;font-size:.7rem;background:rgba(10,10,10,.6)}
+.treatment{max-width:820px;margin:0 auto;padding:44px 5% 8px}
+.treatment h2,.storybook h2,.producers-note h2{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#d4af37;font-size:1.3rem;text-align:center;margin-bottom:18px}
+.treatment .genre-tone{text-align:center;font-family:'Courier Prime',Courier,monospace;color:#a0a0a0;margin-bottom:26px;line-height:1.6}
+.treatment .manuscript{font-family:'Courier Prime',Courier,monospace;color:#f5f5f5;line-height:1.85}
+.treatment .manuscript p{margin-bottom:18px}
+.treatment .manuscript strong{display:block;color:#d4af37;letter-spacing:2px;margin:26px 0 8px}
+.storybook{max-width:1100px;margin:0 auto;padding:36px 5% 8px}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.scene-card{background:#111;border:1px solid rgba(255,255,255,.1);padding-bottom:16px}
+.scene-card img{width:100%;height:auto;display:block}
+.scene-card figcaption{font-family:'Courier Prime',Courier,monospace;color:#a0a0a0;font-size:.85rem;line-height:1.6;margin:12px 14px 0}
+.scene-card figcaption b{color:#d4af37;display:block;letter-spacing:2px;text-transform:uppercase;font-size:.7rem;margin-bottom:6px}
+.producers-note{max-width:760px;margin:0 auto;padding:36px 5% 10px;text-align:center}
+.producers-note p{color:#f5f5f5;line-height:1.7;margin-bottom:14px}
+.producers-note .producers-link{color:#d4af37;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border:1px solid #d4af37;padding:10px 22px;display:inline-block;margin-top:8px;font-size:.75rem}
+.prev-next{display:flex;justify-content:space-between;gap:16px;max-width:900px;margin:40px auto 0;padding:24px 5%;border-top:1px solid rgba(255,255,255,.1)}
+.prev-next a{color:#d4af37;text-decoration:none;letter-spacing:1px;text-transform:uppercase;font-size:.75rem}
+.prev-next .spacer{flex:1}
+.site-footer{text-align:center;padding:36px 5% 48px;color:#a0a0a0;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+.site-footer p{margin:4px 0}
+</style>
 </head>
-<body class="treatment-page">
-    <nav class="top-nav">
-        <div class="nav-left">CHAPTER 17 OF 17</div>
-        <div class="nav-center">REALM PICTURES HISTORICAL ARCHIVE</div>
-        <div class="nav-right"><a href="index.html">INDEX</a></div>
-    </nav>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/kinrealm-logo.svg" alt="KinRealm Pictures" class="brand-mark"><span class="brand-name">KINREALM <em>PICTURES</em></span></a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <div class="nav-drop">
+      <button class="nav-drop-btn" aria-haspopup="true">The Slate ▾</button>
+      <div class="nav-drop-panel">
+        <a href="01-deadhead.html">01 · Deadhead</a>
+        <a href="02-global-citizen-joe.html">02 · Global Citizen Joe</a>
+        <a href="03-the-lost-american.html">03 · O Americano Perdido / The Lost American</a>
+        <a href="04-masthead-off-the-record.html">04 · Masthead Off the Record</a>
+        <a href="05-ghosts-in-the-console.html">05 · The Ghosts in the Console</a>
+        <a href="06-the-gorgon-protocol.html">06 · The Gorgon Protocol</a>
+        <a href="07-flag.html">07 · Flag</a>
+        <a href="08-sovereign-mind.html">08 · Sovereign Mind</a>
+        <a href="09-architecture-of-failure.html">09 · The Architecture of Failure</a>
+        <a href="10-the-excellence-tax.html">10 · The Excellence Tax</a>
+        <a href="11-the-silent-echo.html">11 · The Silent Echo</a>
+        <a href="12-god-is-an-idiot.html">12 · God Is an Idiot</a>
+        <a href="13-the-purchase-pilot.html">13 · The Purchase Pilot</a>
+        <a href="14-tier-alpha.html">14 · Tier Alpha</a>
+        <a href="15-the-brown-hammer-com.html">15 · The Brown Hammer Company</a>
+        <a href="16-lethal-ledger.html">16 · Lethal Ledger: The Fission of Vision</a>
+        <a href="17-hell-for-leather.html">17 · Hell for Leather</a>
+        <a href="18-clown-a1.html">18 · Clown</a>
+      </div>
+    </div>
+    <a href="archive.html">The Archive</a>
+    <a href="producers.html">For Producers</a>
+    <a href="index.html#about">The Ledger</a>
+  </nav>
+</header>
+<main>
+  <section class="chapter-hero">
+    <img class="hero-bg" src="thebrownhammercompany.png" alt="The Brown Hammer Company key art">
+    <div class="hero-shade"></div>
+    <div class="hero-inner">
+      <p class="kicker">Chapter 15 · The Ledger of Visions</p>
+      <h1>The Brown Hammer Company</h1>
+      <p class="logline">"Two men, one name, and a secret that forged a nation. In the post-Civil War South, a master smith and his former master’s son build an empire on the strength of iron—and a pact of silence that hides the true architect of the American Industrial Revolution."</p>
+      <p><span class="status-label">Development / Concept — not a produced credit</span></p>
+    </div>
+  </section>
 
-    <article class="content-wrapper">
-        
-        <header class="treatment-header">
-            <h1 class="movie-title">THE BROWN HAMMER COMPANY</h1>
-            <p class="logline">
-                "Two men, one name, and a secret that forged a nation. In the post-Civil War South, a master smith and his former master’s son build an empire on the strength of iron—and a pact of silence that hides the true architect of the American Industrial Revolution."
-            </p>
-        </header>
+  <section class="treatment">
+    <h2>The Treatment</h2>
+    <p class="genre-tone">Genre / Tone: Historical epic. In the post-Civil War South, a master smith and his former master’s son build an empire on the strength of iron — and a pact of silence that hides the true architect of the American Industrial Revolution.</p>
+    <div class="manuscript">
+      <p><strong>THE FORGE OF IDENTITY</strong> In the humid grit of post-Civil War Tallahassee, two men bound by a single name, Brown, forge an industrial empire that defies the social gravity of the South. Henry Brown, a man of quiet genius and massive physical power, possesses a "rigorous" mastery over iron that makes his hammers the indestructible standard of American craftsmanship. Beside him stands Arthur Brown, the son of Henry’s former master, who serves as the authoritative public face of the company. Together, they navigate a "harmonious yet harrowing" partnership: Arthur handles the bankers, the patents, and the Presidents, while Henry—dressed in the professional attire of a master smith—engineers the soul of the product from the shadows of the factory floor.</p>
+      <p><strong>THE INDUSTRIAL SECRET</strong> As the decades pass, the Brown Hammer Company grows into a global titan, yet the partnership remains locked in a high-contrast world of black-and-white secrecy. While the public celebrates Arthur as the visionary industrialist, the internal reality is revealed in a pivotal company portrait: the two men standing side-by-side on a factory catwalk, overseeing a diverse workforce. This image captures the unspoken truth of the "Invisible Brown." Henry amasses significant private wealth and commands the respect of hundreds of laborers, but he remains a ghost in the annals of American history, his intellectual property signed away in a pact of survival and necessity.</p>
+      <p><strong>THE FINAL STRIKE</strong> The film’s climax reaches across forty years to a final, public reckoning. As Arthur lies on his deathbed, the weight of the stolen legacy becomes too heavy to bear. In a final act of definitive authority, he publishes a manifesto that strips away his own myth, revealing to the world that the genius, the quality, and the very foundation of the empire belonged to Henry Brown. The story concludes not with a tragedy, but with a monumental shift in perspective. As the secret is shattered, the world finally recognizes the "large, muscular hands" that built the nation’s infrastructure, leaving Henry standing alone in the cathedral of his forge—finally the recognized owner of his own name and legacy.</p>
+    </div>
+    <!-- EXPANSION: fuller treatment text from the Gemini deep pull drops in here -->
+  </section>
 
-        <section class="poster-container" style="text-align: center; margin-bottom: 40px;">
-            <img src="thebrownhammercompany.png" alt="The Brown Hammer Company Cover" style="max-width: 100%; height: auto; border: 2px solid var(--accent); box-shadow: 0 15px 45px rgba(0,0,0,0.9);">
-            <p style="font-size: 0.7rem; color: var(--accent); margin-top: 10px; letter-spacing: 2px;">OFFICIAL KEY ART // THE FORGE OF IDENTITY</p>
-        </section>
+  <section class="storybook">
+    <h2>The Storybook</h2>
+    <div class="scene-grid">
+      <figure class="scene-card">
+        <img src="the-brown-hammer-com-scene-1.jpg" alt="Henry Brown at the forge in post-Civil War Tallahassee">
+        <figcaption><b>Scene 1 · The Forge of Identity</b> In the humid grit of post-Civil War Tallahassee, Henry Brown — a man of quiet genius and massive physical power — works the forge, his "rigorous" mastery over iron making his hammers the indestructible standard of American craftsmanship.</figcaption>
+      </figure>
+      <figure class="scene-card">
+        <img src="the-brown-hammer-com-scene-2.jpg" alt="The pivotal company portrait — Henry and Arthur side-by-side on the factory catwalk">
+        <figcaption><b>Scene 2 · The Catwalk Portrait</b> The pivotal company portrait: the two men standing side-by-side on a factory catwalk, overseeing a diverse workforce — the image that captures the unspoken truth of the "Invisible Brown."</figcaption>
+      </figure>
+      <figure class="scene-card">
+        <img src="the-brown-hammer-com-scene-3.jpg" alt="Henry standing alone in the cathedral of his forge, the recognized owner of his name">
+        <figcaption><b>Scene 3 · The Final Strike</b> As the secret is shattered, the world finally recognizes the "large, muscular hands" that built the nation’s infrastructure — leaving Henry standing alone in the cathedral of his forge, finally the recognized owner of his own name and legacy.</figcaption>
+      </figure>
+    </div>
+  </section>
 
-        <section class="video-container">
-            <div class="media-placeholder">
-                <p class="status-overlay">ARCHIVAL FILM // 35MM RECOVERY // STATUS: RESTORING</p>
-                <div class="glitch-box">
-                    <p>THE CATWALK PORTRAIT // SUBJECT: HENRY & ARTHUR</p>
-                </div>
-            </div>
-        </section>
+  <section class="producers-note">
+    <h2>For Producers</h2>
+    <p>This treatment is held by Realm Pictures / Solomon Kin Records, LLC Media Group. It is presented for option, acquisition, and co-production discussion; full materials are available on request.</p>
+    <p>Development / Concept — not a produced credit.</p>
+    <a class="producers-link" href="producers.html">For Producers</a>
+  </section>
 
-        <section class="full-text">
-            <h2>The Treatment: The Forge of Identity</h2>
-            <div class="manuscript-area">
-                <strong>THE FORGE OF IDENTITY</strong>
-                In the humid grit of post-Civil War Tallahassee, two men bound by a single name, Brown, forge an industrial empire that defies the social gravity of the South. Henry Brown, a man of quiet genius and massive physical power, possesses a "rigorous" mastery over iron that makes his hammers the indestructible standard of American craftsmanship. Beside him stands Arthur Brown, the son of Henry’s former master, who serves as the authoritative public face of the company. Together, they navigate a "harmonious yet harrowing" partnership: Arthur handles the bankers, the patents, and the Presidents, while Henry—dressed in the professional attire of a master smith—engineers the soul of the product from the shadows of the factory floor.
-
-                <strong>THE INDUSTRIAL SECRET</strong>
-                As the decades pass, the Brown Hammer Company grows into a global titan, yet the partnership remains locked in a high-contrast world of black-and-white secrecy. While the public celebrates Arthur as the visionary industrialist, the internal reality is revealed in a pivotal company portrait: the two men standing side-by-side on a factory catwalk, overseeing a diverse workforce. This image captures the unspoken truth of the "Invisible Brown." Henry amasses significant private wealth and commands the respect of hundreds of laborers, but he remains a ghost in the annals of American history, his intellectual property signed away in a pact of survival and necessity.
-
-                <strong>THE FINAL STRIKE</strong>
-                The film’s climax reaches across forty years to a final, public reckoning. As Arthur lies on his deathbed, the weight of the stolen legacy becomes too heavy to bear. In a final act of definitive authority, he publishes a manifesto that strips away his own myth, revealing to the world that the genius, the quality, and the very foundation of the empire belonged to Henry Brown. The story concludes not with a tragedy, but with a monumental shift in perspective. As the secret is shattered, the world finally recognizes the "large, muscular hands" that built the nation’s infrastructure, leaving Henry standing alone in the cathedral of his forge—finally the recognized owner of his own name and legacy.
-            </div>
-        </section>
-
-        <section class="interaction-area">
-            <h3>Annotate the Ledger</h3>
-            <p class="instruction">The secret is shattered. Log your thoughts on the Henry Brown legacy.</p>
-            <div class="comment-box">
-                <textarea placeholder="Record your observations in the ledger..."></textarea>
-                <button class="submit-btn">CLAIM LEGACY</button>
-            </div>
-        </section>
-    </article>
-
-    <footer class="bottom-nav">
-        <a href="14-tier-alpha.html" class="nav-btn prev">← PREVIOUS: TIER ALPHA</a>
-        <a href="16-lethal-ledger.html" class="nav-btn next">LETHAL LEDGER →</a>
-    </footer>
-
+  <nav class="prev-next">
+    <a href="14-tier-alpha.html">← 14 · Tier Alpha</a>
+    <span class="spacer"></span>
+    <a href="16-lethal-ledger.html">16 · Lethal Ledger: The Fission of Vision →</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <p>KINREALM PICTURES — THE LEDGER OF VISIONS</p>
+  <p>© 2026 NEHEMIAH MMM BROWN INC. | PHILADELPHIA MEDIA GROUP</p>
+</footer>
+<script>
+document.querySelector('.nav-toggle').addEventListener('click', function () {
+  var nav = document.querySelector('.site-nav');
+  var open = nav.classList.toggle('open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelector('.nav-drop-btn').addEventListener('click', function () {
+  this.parentElement.classList.toggle('open');
+});
+</script>
 </body>
 </html>
