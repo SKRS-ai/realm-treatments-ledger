@@ -251,7 +251,7 @@ body.cover-page { padding-top: 0; }
 
 /* --- 7. CHAPTER / STORYBOOK PAGES --- */
 .treatment-page { padding-top: 0; background: radial-gradient(circle at top, #131313, #000); }
-.chapter-hero { position: relative; min-height: 68vh; display: flex; align-items: flex-end; overflow: hidden; }
+.chapter-hero { position: relative; min-height: 82vh; display: flex; align-items: flex-end; overflow: hidden; }
 .chapter-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .chapter-hero::after {
     content: ""; position: absolute; inset: 0;
@@ -285,12 +285,12 @@ body.cover-page { padding-top: 0; }
 .status-overlay { font-family: var(--font-script); color: var(--accent); letter-spacing: 2px; }
 
 .storybook-gallery {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 26px; max-width: 1180px; margin: 0 auto; padding: 10px 24px 20px;
+    display: grid; grid-template-columns: 1fr;
+    gap: 34px; max-width: 1100px; margin: 0 auto; padding: 10px 24px 20px;
 }
 .scene-card { background: var(--panel); border: 1px solid var(--border-color); overflow: hidden; transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease; }
 .scene-card:hover { transform: translateY(-6px); border-color: var(--gold-border); box-shadow: 0 18px 38px rgba(0,0,0,0.7); }
-.scene-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.scene-card img { width: 100%; height: auto; }
 .scene-card figcaption { padding: 15px 17px 17px; }
 .scene-card .scene-no { font-family: var(--font-script); color: var(--accent); font-size: 0.7rem; letter-spacing: 3px; text-transform: uppercase; display: block; margin-bottom: 6px; }
 .scene-card .scene-caption { color: #dcdcdc; font-size: 0.9rem; line-height: 1.55; }
